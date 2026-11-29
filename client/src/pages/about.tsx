@@ -2,17 +2,18 @@ import React from "react";
 import { useLanguage } from "@/lib/language-context";
 import { motion } from "framer-motion";
 import { SEO } from "@/components/seo";
-import aboutImage from "@assets/Yuny-3_1764442795806.png";
+import aboutImage from "@assets/Yuny-3_1764442795806.webp";
 
 export default function About() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const getSeoPath = (p: string) => (language === "es" ? `/es${p}` : p);
 
   return (
     <section className="pt-32 pb-24 bg-white min-h-screen flex items-center">
       <SEO
-        title="About Us | YUNY Beauty Salon"
-        description="Learn about YUNY Beauty Salon, a boutique salon in Bristol, TN dedicated to providing exceptional hair care services in a relaxing environment."
-        image={aboutImage}
+        title={(t as any).seoAboutTitle}
+        description={(t as any).seoAboutDesc}
+        breadcrumbs={[{ name: (t as any).navAbout, path: getSeoPath("/about") }]}
       />
       <div className="container mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-16 items-center">
@@ -23,12 +24,15 @@ export default function About() {
             transition={{ duration: 0.8 }}
             className="order-2 md:order-1"
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-8 tracking-widest text-primary">
+            <h1 className="text-3xl md:text-4xl font-bold mb-8 tracking-widest text-primary">
               {t.aboutTitle}
-            </h2>
+            </h1>
             <div className="w-20 h-1 bg-accent mb-8" />
             <p className="text-primary leading-loose text-lg font-light">
               {t.aboutText}
+            </p>
+            <p className="text-primary leading-loose text-lg font-light mt-6">
+              {(t as any).bilingualNote}
             </p>
           </motion.div>
 
@@ -42,7 +46,7 @@ export default function About() {
             <div className="aspect-[3/4] w-full overflow-hidden">
               <img
                 src={aboutImage}
-                alt="About Us"
+                alt="YUNY Beauty Salon in Bristol, TN"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
             </div>

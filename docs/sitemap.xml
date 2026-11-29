@@ -1,8 +1,101 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://yunybeautysalon.com/</loc>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/es/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/about/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/about/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/es/about/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/about/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/services/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/services/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/es/services/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/services/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/services/cutting/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/services/cutting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/services/cutting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/services/cutting/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/es/services/cutting/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/services/cutting/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/services/cutting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/services/cutting/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/services/color/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/services/color/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/services/color/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/services/color/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/es/services/color/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/services/color/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/services/color/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/services/color/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/services/treatments/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/services/treatments/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/services/treatments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/services/treatments/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/es/services/treatments/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/services/treatments/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/services/treatments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/services/treatments/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/book/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/book/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/book/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/book/"/>
+  </url>
+  <url>
+    <loc>https://yunybeautysalon.com/es/book/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunybeautysalon.com/book/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yunybeautysalon.com/es/book/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunybeautysalon.com/book/"/>
   </url>
 </urlset>

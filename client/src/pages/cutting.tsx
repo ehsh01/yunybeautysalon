@@ -6,6 +6,7 @@ import { useLocation } from "wouter";
 
 export default function Cutting() {
   const { t, language } = useLanguage();
+  const getSeoPath = (p: string) => (language === "es" ? `/es${p}` : p);
   // Cast t to any to access new properties
   const translations = t as any;
   const [_, setLocation] = useLocation();
@@ -17,9 +18,9 @@ export default function Cutting() {
   return (
     <section className="pt-32 pb-24 min-h-screen relative overflow-hidden flex flex-col items-center">
       <SEO
-        title="Hair Cutting & Styling | YUNY Beauty Salon"
-        description="Precision haircuts for women and men in Bristol, TN. Includes wash, blow-dry, and styling options."
-        image={cuttingImage}
+        title={(t as any).seoCuttingTitle}
+        description={(t as any).seoCuttingDesc}
+        breadcrumbs={[{ name: (t as any).navServices, path: getSeoPath("/services") }, { name: (t as any).serviceCutting, path: getSeoPath("/services/cutting") }]}
       />
       {/* Background Image */}
       <div className="absolute inset-0 z-0">

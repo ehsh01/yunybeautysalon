@@ -2,11 +2,12 @@ import React from "react";
 import { useLanguage } from "@/lib/language-context";
 import { motion } from "framer-motion";
 import { SEO } from "@/components/seo";
-import bookingImage from "@assets/Booking-page-last_1764446873576.png";
+import bookingImage from "@assets/Booking-page-last_1764446873576.webp";
 import { Link } from "wouter";
 
 export default function Book() {
   const { t, language } = useLanguage();
+  const getSeoPath = (p: string) => (language === "es" ? `/es${p}` : p);
   const translations = t as any;
 
   const getPath = (path: string) => {
@@ -16,15 +17,17 @@ export default function Book() {
   return (
     <section className="pt-32 pb-24 min-h-screen flex flex-col items-center relative overflow-hidden">
       <SEO
-        title="Book Appointment | YUNY Beauty Salon"
-        description="Book your appointment at YUNY Beauty Salon in Bristol, TN. Call 786-436-8830 or book online."
-        image={bookingImage}
+        title={(t as any).seoBookTitle}
+        description={(t as any).seoBookDesc}
+        breadcrumbs={[{ name: (t as any).navBook, path: getSeoPath("/book") }]}
       />
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img
           src={bookingImage}
-          alt="Booking Background"
+          alt=""
+          aria-hidden="true"
+          decoding="async"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-white/90 backdrop-blur-sm"></div>
@@ -73,21 +76,44 @@ export default function Book() {
           </a>
         </motion.div>
 
+        <p className="mb-6 text-black/80 font-light">
+          <a
+            href="https://book.squareup.com/appointments/qdhoqrnshqclrg/location/LDS7Z0YYKSKAZ/services"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-black font-medium border-b border-black/40 hover:border-black transition-colors"
+          >
+            {translations.bookSquareLink}
+          </a>{" "}
+          <span>{translations.bookOrCall}</span>
+        </p>
+
         <motion.div
            initial={{ opacity: 0, y: 20 }}
            animate={{ opacity: 1, y: 0 }}
            transition={{ delay: 0.4 }}
-           className="bg-white p-4 rounded-lg shadow-xl min-h-[600px] flex justify-center mb-16"
+           className="bg-white p-0 md:p-4 rounded-lg shadow-xl min-h-[600px] flex justify-center mb-4 overflow-hidden"
         >
-           {/* Direct Iframe Embed to prevent redirect breakouts */}
+           {/* Square Appointments embed (same as Square's official widget). Choosing a service
+               opens Square's booking flow in a new tab, so popups must be able to escape the sandbox. */}
            <iframe 
              src="https://app.squareup.com/appointments/buyer/widget/qdhoqrnshqclrg/LDS7Z0YYKSKAZ"
              style={{ width: '100%', height: '800px', border: 'none', minHeight: '500px' }}
              allow="payment app.squareup.com"
-             sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-modals"
+             sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-top-navigation-by-user-activation allow-storage-access-by-user-activation"
              title="Square Booking Widget"
            />
         </motion.div>
+        <p className="mb-16 text-sm text-black/70">
+          <a
+            href="https://book.squareup.com/appointments/qdhoqrnshqclrg/location/LDS7Z0YYKSKAZ/services"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border-b border-black/30 hover:border-black transition-colors"
+          >
+            {translations.bookFallback}
+          </a>
+        </p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -112,7 +138,7 @@ export default function Book() {
               rel="noopener noreferrer"
               className="text-xs uppercase tracking-widest border-b border-black/30 hover:border-black inline-block mt-4 transition-colors text-black"
             >
-              Get Directions
+              {translations.getDirections}
             </a>
           </div>
         </motion.div>
