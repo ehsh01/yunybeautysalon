@@ -31,9 +31,6 @@ export default function About() {
             <p className="text-primary leading-loose text-lg font-light">
               {t.aboutText}
             </p>
-            <p className="text-primary leading-loose text-lg font-light mt-6">
-              {(t as any).bilingualNote}
-            </p>
           </motion.div>
 
           {/* Image Column (Moved to Right) */}

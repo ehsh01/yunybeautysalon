@@ -21,7 +21,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     inLanguage: language,
-    mainEntity: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => ({
+    mainEntity: [1, 2, 3, 4, 5, 6].map((n) => ({
       "@type": "Question",
       name: translations[`faqQ${n}`],
       acceptedAnswer: { "@type": "Answer", text: translations[`faqA${n}`] },
@@ -242,7 +242,7 @@ export default function Home() {
             {translations.faqTitle || "Frequently Asked Questions"}
            </h2>
            <div className="space-y-6">
-             {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => (
+             {[1, 2, 3, 4, 5, 6].map((n) => (
                <div key={n} className="bg-white p-6 shadow-sm">
                  <h3 className="text-lg font-medium mb-2">{translations[`faqQ${n}`]}</h3>
                  <p className="font-light opacity-80">{translations[`faqA${n}`]}</p>
