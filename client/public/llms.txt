@@ -1,13 +1,12 @@
 # YUNY Beauty Salon
 
-> Bilingual (English / Spanish — se habla español) hair salon in Bristol, Tennessee, serving the Tri-Cities area (Bristol TN & VA, Kingsport, Johnson City, Abingdon, Blountville, Bluff City). Haircuts, hair color, balayage, highlights, color correction and luxury hair treatments. Book online through Square or by phone.
+> Professional hair salon in Bristol, Tennessee offering hair cutting, coloring, balayage and luxury hair treatments in a relaxing, boutique-style space. Book online through Square or by phone.
 
 ## Contact
-- Name: YUNY Beauty Salon (Yuny's Beauty Salon)
+- Name: YUNY Beauty Salon
 - Address: 1042 Old Jonesboro Rd, Bristol, TN 37620, USA
 - Phone: 786-436-8830 (+1-786-436-8830)
 - Hours: Tuesday–Saturday 9:00 AM – 5:00 PM; closed Sunday and Monday
-- Languages: English, Spanish
 - Website: https://yunybeautysalon.com/
 - Instagram: https://www.instagram.com/yuny_beauty
 - Facebook: https://www.facebook.com/profile.php?id=61585203983413
@@ -19,11 +18,11 @@
 
 ## Services
 - [All services](https://yunybeautysalon.com/services/): overview of cutting, color and treatments
-- [Haircuts & styling](https://yunybeautysalon.com/services/cutting/): women's, men's and kids' cuts; bob, butterfly and layered cuts; bang trims; blow-dry; flat iron and curls. Every cut includes wash and blow-dry.
+- [Haircuts & styling](https://yunybeautysalon.com/services/cutting/): women's and men's cuts; bob, butterfly and layered cuts; bang trims; blow-dry; flat iron and curls. Every cut includes wash and blow-dry.
 - [Hair color](https://yunybeautysalon.com/services/color/): base and full color, balayage, partial and full highlights, lowlights, gloss, platinum and all blonde shades, brunette, reds, color correction (by consultation)
 - [Hair treatments](https://yunybeautysalon.com/services/treatments/): Kérastase Fusio-Dose and Chronologiste, Brazilian Blowout, Amazon X-treme keratin, Olaplex bond-building, deep treatments, hair botox, hair surgery
 
-## Pages
+## Pages (English and Spanish versions)
 - [Home](https://yunybeautysalon.com/) · [Inicio (español)](https://yunybeautysalon.com/es/)
 - [About](https://yunybeautysalon.com/about/) · [Sobre nosotros](https://yunybeautysalon.com/es/about/)
 - [Book](https://yunybeautysalon.com/book/) · [Reservar](https://yunybeautysalon.com/es/book/)
