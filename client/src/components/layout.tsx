@@ -187,7 +187,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   </svg>
                 </a>
                 <a
-                  href="https://www.facebook.com/profile.php?id=61585203983413&mibextid=wwXIfr&rdid=jpJQnWpNRNYbd9Bx&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CD3oHk1nu%2F%3Fmibextid%3DwwXIfr#"
+                  href="https://www.facebook.com/profile.php?id=61585203983413"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-colors cursor-pointer"

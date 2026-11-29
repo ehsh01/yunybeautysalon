@@ -6,6 +6,7 @@ import { useLocation } from "wouter";
 
 export default function Treatments() {
   const { t, language } = useLanguage();
+  const getSeoPath = (p: string) => (language === "es" ? `/es${p}` : p);
   // Cast t to any to access new properties
   const translations = t as any;
   const [_, setLocation] = useLocation();
@@ -17,9 +18,9 @@ export default function Treatments() {
   return (
     <section className="pt-32 pb-24 min-h-screen relative overflow-hidden flex flex-col items-center">
       <SEO
-        title="Hair Treatments | YUNY Beauty Salon"
-        description="Revitalize your hair with our luxury treatments including Kerastase, Brazilian Blowout, Olaplex, and more."
-        image={treatmentsImage}
+        title={(t as any).seoTreatmentsTitle}
+        description={(t as any).seoTreatmentsDesc}
+        breadcrumbs={[{ name: (t as any).navServices, path: getSeoPath("/services") }, { name: (t as any).serviceTreatments, path: getSeoPath("/services/treatments") }]}
       />
       {/* Background Image */}
       <div className="absolute inset-0 z-0">

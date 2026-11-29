@@ -7,6 +7,7 @@ import servicesImage from "@assets/Services-latest_1764510045140.webp";
 
 export default function Services() {
   const { t, language } = useLanguage();
+  const getSeoPath = (p: string) => (language === "es" ? `/es${p}` : p);
 
   // Cast t to any to access the new properties until TypeScript picks them up or if they are dynamic
   const translations = t as any;
@@ -30,9 +31,9 @@ export default function Services() {
   return (
     <section className="pt-32 pb-24 min-h-screen relative overflow-hidden flex flex-col">
       <SEO
-        title="Services | YUNY Beauty Salon"
-        description="Explore our range of hair services including precision cutting, expert coloring, and revitalizing treatments."
-        image={servicesImage}
+        title={(t as any).seoServicesTitle}
+        description={(t as any).seoServicesDesc}
+        breadcrumbs={[{ name: (t as any).navServices, path: getSeoPath("/services") }]}
       />
       {/* Background Image */}
       <div className="absolute inset-0 z-0">

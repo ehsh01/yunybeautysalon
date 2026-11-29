@@ -1,6 +1,7 @@
 import { build as esbuild } from "esbuild";
 import { build as viteBuild } from "vite";
 import { rm, readFile, cp, mkdir } from "fs/promises";
+import { prerender } from "./prerender";
 
 // server deps to bundle to reduce openat(2) syscalls
 // which helps cold start times
@@ -38,6 +39,13 @@ async function buildAll() {
 
   console.log("building client...");
   await viteBuild();
+
+  if (process.env.SKIP_PRERENDER) {
+    console.log("skipping prerender (SKIP_PRERENDER set)");
+  } else {
+    console.log("prerendering routes...");
+    await prerender();
+  }
 
   console.log("copying docs to dist/public...");
   await mkdir("dist/public", { recursive: true });

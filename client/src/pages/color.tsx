@@ -6,6 +6,7 @@ import { useLocation } from "wouter";
 
 export default function Color() {
   const { t, language } = useLanguage();
+  const getSeoPath = (p: string) => (language === "es" ? `/es${p}` : p);
   // Cast t to any to access new properties
   const translations = t as any;
   const [_, setLocation] = useLocation();
@@ -17,9 +18,9 @@ export default function Color() {
   return (
     <section className="pt-32 pb-24 min-h-screen relative overflow-hidden flex flex-col items-center">
       <SEO
-        title="Hair Color Services | YUNY Beauty Salon"
-        description="Expert hair coloring services in Bristol, TN. Balayage, highlights, color correction, and more."
-        image={colorImage}
+        title={(t as any).seoColorTitle}
+        description={(t as any).seoColorDesc}
+        breadcrumbs={[{ name: (t as any).navServices, path: getSeoPath("/services") }, { name: (t as any).serviceColor, path: getSeoPath("/services/color") }]}
       />
       {/* Background Image */}
       <div className="absolute inset-0 z-0">

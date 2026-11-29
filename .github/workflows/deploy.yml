@@ -1,0 +1,67 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium for prerendering
+        run: npx playwright install --with-deps chromium
+
+      - name: Build (Vite + prerender all EN/ES routes into docs/)
+        run: npm run build
+
+      - name: Check build output
+        run: |
+          test "$(cat docs/CNAME)" = "yunybeautysalon.com"
+          for p in index.html 404.html robots.txt sitemap.xml llms.txt opengraph.jpg \
+                   about/index.html services/index.html services/cutting/index.html \
+                   services/color/index.html services/treatments/index.html book/index.html \
+                   es/index.html es/about/index.html es/services/index.html es/services/cutting/index.html \
+                   es/services/color/index.html es/services/treatments/index.html es/book/index.html; do
+            test -s "docs/$p" || { echo "missing docs/$p"; exit 1; }
+          done
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
